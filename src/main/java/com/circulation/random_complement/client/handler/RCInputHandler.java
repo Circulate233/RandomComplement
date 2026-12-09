@@ -106,12 +106,12 @@ public class RCInputHandler {
         counter = (counter + ((++counter1 & 1) == 0 ? 1 : 0)) % 14;
     }
 
-    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    @SubscribeEvent(priority = EventPriority.HIGH)
     public void onInputEvent(final InputEvent.KeyInputEvent event) {
         doPickBlock();
     }
 
-    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    @SubscribeEvent(priority = EventPriority.HIGH)
     public void onInputEvent(final InputEvent.MouseInputEvent event) {
         doPickBlock();
     }
